@@ -5,8 +5,8 @@ const nextConfig = {
     optimizePackageImports: ['ogl', 'gsap'],
   },
   
-  // Fix filesystem performance issue - use local temp directory
-  distDir: process.env.NODE_ENV === 'development' ? '/tmp/fg-renewed-build' : '.next',
+  // Use default .next directory for better performance
+  // distDir: '.next',
   
   // Image optimization
   images: {

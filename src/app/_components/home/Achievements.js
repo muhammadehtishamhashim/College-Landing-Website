@@ -15,7 +15,7 @@ const achievements = [
     title: 'BSCS Topper',
     description: 'Ali Ahmad achieved the highest marks in Bachelor of Computer Science program',
     student: 'Ali Ahmad',
-    image: '/Achievments/BSCStopper-Ali Ahmad.png',
+    image: '/Achievments/BSCStopper-AliAhmad.png',
     category: 'Academic Excellence'
   },
   {
@@ -23,7 +23,7 @@ const achievements = [
     title: 'BS Physics Topper',
     description: 'Fatima Sajid secured top position in Bachelor of Physics program',
     student: 'Fatima Sajid',
-    image: '/Achievments/BSPhysicsTopper-Fatima Sajid.png',
+    image: '/Achievments/BSPhysicsTopper-FatimaSajid.png',
     category: 'Academic Excellence'
   },
   {
@@ -153,12 +153,12 @@ const Achievements = () => {
                     </span>
                   </div>
                 </div>
-                
+
                 {/* Content */}
                 <div className="p-4 flex flex-col flex-grow">
                   <h3 className="text-lg font-bold text-white mb-2">{achievement.title}</h3>
                   <p className="text-gray-400 text-sm mb-3 flex-grow">{achievement.description}</p>
-                  
+
                   {/* Student Name */}
                   <div className="flex items-center justify-between">
                     <div className="flex items-center space-x-2">
