@@ -7,6 +7,7 @@ const MobileNavToggle = ({ isOpen, onClick }) => {
       className="relative w-10 h-10 flex items-center justify-center rounded-lg bg-green-500/10 hover:bg-green-500/20 transition-colors duration-200 focus:outline-none focus:ring-2 focus:ring-green-500/30 border border-green-500/20 will-change-transform"
       aria-label="Toggle mobile menu"
       aria-expanded={isOpen}
+      aria-controls="mobile-menu"
       style={{ transform: 'translateZ(0)' }}
     >
       <div className="w-6 h-5 flex flex-col justify-between">

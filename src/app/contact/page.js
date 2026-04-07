@@ -69,7 +69,7 @@ export default function Contact() {
             {/* Map Placeholder */}
             <div className="bg-gray-200 rounded-2xl h-96 flex items-center justify-center">
               <div className="text-center">
-                <span className="text-4xl mb-4 block">🗺️</span>
+                <span className="text-4xl mb-4 block" role="img" aria-label="Map icon">🗺️</span>
                 <p className="text-gray-600">Interactive Map</p>
                 <p className="text-sm text-gray-500 mt-2">{contact.address}</p>
               </div>

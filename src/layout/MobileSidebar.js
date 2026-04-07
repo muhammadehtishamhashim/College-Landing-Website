@@ -65,6 +65,7 @@ const MobileSidebar = ({ isOpen, onClose }) => {
 
           {/* Sidebar */}
           <motion.div 
+            id="mobile-menu"
             initial={{ x: '-100%' }}
             animate={{ x: 0 }}
             exit={{ x: '-100%' }}
@@ -123,6 +124,8 @@ const MobileSidebar = ({ isOpen, onClose }) => {
                         <div>
                           <button
                             onClick={() => setExpandedItem(isExpanded ? null : index)}
+                            aria-expanded={isExpanded}
+                            aria-controls={`mobile-dropdown-${index}`}
                             className={`w-full flex items-center justify-between px-4 py-3 rounded-xl text-base font-medium transition-all duration-200 relative overflow-hidden ${
                               isActive
                                 ? 'bg-green-500/20 text-green-300 border-l-4 border-green-400 font-medium'
@@ -146,6 +149,7 @@ const MobileSidebar = ({ isOpen, onClose }) => {
                           <AnimatePresence>
                             {isExpanded && (
                               <motion.div
+                                id={`mobile-dropdown-${index}`}
                                 initial={{ opacity: 0, height: 0 }}
                                 animate={{ opacity: 1, height: 'auto' }}
                                 exit={{ opacity: 0, height: 0 }}

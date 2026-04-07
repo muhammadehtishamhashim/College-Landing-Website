@@ -8,6 +8,7 @@ import { motion } from 'framer-motion';
 import DesktopNavigation from './DesktopNavigation';
 import MobileNavToggle from './MobileNavToggle';
 import MobileSidebar from './MobileSidebar';
+import ThemeToggle from './ThemeToggle';
 
 const Header = () => {
   const [isMobileMenuOpen, setIsMobileMenuOpen] = useState(false);
@@ -81,6 +82,11 @@ const Header = () => {
             {/* Desktop Navigation - Pushed to the right with extra spacing */}
             <div className="hidden lg:flex ml-auto pl-8 xl:pl-12">
               <DesktopNavigation isScrolled={isScrolled} />
+            </div>
+
+            {/* Theme Toggle */}
+            <div className="ml-auto lg:ml-6 flex items-center">
+              <ThemeToggle />
             </div>
 
           </div>
