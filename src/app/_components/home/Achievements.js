@@ -3,6 +3,7 @@
 import { useEffect, useRef } from 'react';
 import gsap from 'gsap';
 import { ScrollTrigger } from 'gsap/ScrollTrigger';
+import Image from 'next/image';
 
 // Register ScrollTrigger plugin
 if (typeof window !== 'undefined') {
@@ -141,11 +142,14 @@ const Achievements = () => {
             >
               <div className="flex flex-col h-full">
                 {/* Achievement Image */}
+                {/* ⚡ Bolt Optimization: Replaced native img with next/image for automatic lazy loading, modern format serving (WebP), and visual stability below the fold. */}
                 <div className="relative h-40 w-full overflow-hidden bg-gray-700">
-                  <img
+                  <Image
                     src={achievement.image}
                     alt={achievement.title}
-                    className="w-full h-full object-contain transition-transform duration-300 hover:scale-105"
+                    fill
+                    sizes="(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 33vw"
+                    className="object-contain transition-transform duration-300 hover:scale-105"
                   />
                   <div className="absolute top-3 right-3">
                     <span className="bg-blue-600/90 text-white text-xs px-2 py-1 rounded-full font-medium">
